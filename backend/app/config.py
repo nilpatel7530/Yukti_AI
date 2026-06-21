@@ -4,12 +4,12 @@ import os
 NVIDIA_INVOKE_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 
 NVIDIA_KEYS = {
-    "qwen/qwen3.5-397b-a17b": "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",
-    "stepfun-ai/step-3.7-flash": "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",
-    "nvidia/nemotron-3-ultra-550b-a55b": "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",
-    "minimaxai/minimax-m3": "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",
-    "deepseek-ai/deepseek-v4-pro": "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",
-    "deepseek-ai/deepseek-v4-flash": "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"
+    "qwen/qwen3.5-397b-a17b": os.environ.get("NVIDIA_API_KEY_QWEN", os.environ.get("NVIDIA_API_KEY", "")),
+    "stepfun-ai/step-3.7-flash": os.environ.get("NVIDIA_API_KEY_STEPFUN", os.environ.get("NVIDIA_API_KEY", "")),
+    "nvidia/nemotron-3-ultra-550b-a55b": os.environ.get("NVIDIA_API_KEY_NEMOTRON", os.environ.get("NVIDIA_API_KEY", "")),
+    "minimaxai/minimax-m3": os.environ.get("NVIDIA_API_KEY_MINIMAX", os.environ.get("NVIDIA_API_KEY", "")),
+    "deepseek-ai/deepseek-v4-pro": os.environ.get("NVIDIA_API_KEY_DEEPSEEK_PRO", os.environ.get("NVIDIA_API_KEY", "")),
+    "deepseek-ai/deepseek-v4-flash": os.environ.get("NVIDIA_API_KEY_DEEPSEEK_FLASH", os.environ.get("NVIDIA_API_KEY", ""))
 }
 
 # Local Model Endpoints

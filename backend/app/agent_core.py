@@ -1,3 +1,4 @@
+import os
 import json
 import requests
 import re
@@ -19,12 +20,10 @@ from app.mcp import (
 )
 
 headers = {
-    "Authorization": "Bearer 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",
+    "Authorization": f"Bearer {os.environ.get('NVIDIA_API_KEY', '')}",
     "Accept": "application/json",
     "Content-Type": "application/json"
 }
-
-import os
 
 class DummyResponse:
     """Mock HTTP Response wrapping custom chunk lines for offline/local simulation."""
@@ -550,7 +549,7 @@ def call_model_route(task_type: str, routing: dict, messages: list, stream: bool
             headers_to_use = headers.copy()
             # Dynamic Key Selection from config
             from app.config import NVIDIA_KEYS
-            key = NVIDIA_KEYS.get(model, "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")
+            key = NVIDIA_KEYS.get(model, os.environ.get("NVIDIA_API_KEY", ""))
             headers_to_use["Authorization"] = f"Bearer {key}"
             
             if stream:
