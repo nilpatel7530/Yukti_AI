@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "skills": {
+    "actor-fetch-personality": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/actor-fetch-personality/SKILL.md",
+      "computedHash": "ec012ad1fefe837ae4fe02010aed752182935e92c77941423292b7e7c7bc34fd"
+    },
+    "backlog-workflow": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/backlog-workflow/SKILL.md",
+      "computedHash": "f8256d60f4d3c12d57d21c2720ea5ea3765fad42f6e866a8c2483f9c1b6dac2d"
+    },
+    "commit": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/commit/SKILL.md",
+      "computedHash": "bd974533fcb5287800cc763db2c66b493015ee9c6c39ddef0a2ed84b9a172cd0"
+    },
+    "create-task": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/create-task/SKILL.md",
+      "computedHash": "3c5ac6783401d85bb26ea4888cd13cb5707b46aad3dcda17fac1f23960135f06"
+    },
+    "cuopt-developer": {
+      "source": "NVIDIA/skills",
+      "sourceType": "github",
+      "skillPath": "skills/cuopt-developer/SKILL.md",
+      "computedHash": "bb35f9b0087dce15c620d11d91373ae25038b285ad0f5255983418d257f6369e"
+    },
+    "cuopt-numerical-optimization-api-python": {
+      "source": "NVIDIA/skills",
+      "sourceType": "github",
+      "skillPath": "skills/cuopt-numerical-optimization-api-python/SKILL.md",
+      "computedHash": "6ff13b1ca30628fc58ed87054cc6ebd783fb4a029522072f75ead30ac17d06f5"
+    },
+    "db-migrate": {
+      "source": "alexeykrol/claude-code-starter",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/db-migrate/SKILL.md",
+      "computedHash": "1222bdef3df1bc7aadc469cf75e049e6ffd7886b061f0bcae74bb42625f21493"
+    },
+    "detect-task": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/detect-task/SKILL.md",
+      "computedHash": "bf6a1dbae953a664797b51bad8585a12dc5fa97989269e7014399a6f86af7ac9"
+    },
+    "finish": {
+      "source": "alexeykrol/claude-code-starter",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/finish/SKILL.md",
+      "computedHash": "e371963e15dabc59dd1abad44c9449b848d17a3270803877cc071ddfbc0a6146"
+    },
+    "goal-plan-clean": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/goal-plan-clean/SKILL.md",
+      "computedHash": "75e744307f413c1dcd440d00ca82cc4e9c021f2aa4534f4441b675f45edbf777"
+    },
+    "goal-test": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/goal-test/SKILL.md",
+      "computedHash": "a15e0cab7851b57778f194047cc88a6647ff19f49498af398daf7071a8ec367c"
+    },
+    "housekeeping": {
+      "source": "alexeykrol/claude-code-starter",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/housekeeping/SKILL.md",
+      "computedHash": "dccd9e251273c424856a4dd9c7de6b17f7cf92c0098ee5e08a81f06bff911b6d"
+    },
+    "loop-bb-pr": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/loop-bb-pr/SKILL.md",
+      "computedHash": "5b0d07f45c09dcb848d62ff2464910030d302ede014ad36b18ec33789e50acc7"
+    },
+    "loop-test": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/loop-test/SKILL.md",
+      "computedHash": "e7bcf34150d8ca2302940f2a0c6aafa62a581a7147b16de18caa68ede8847709"
+    },
+    "opinion-workflow": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/opinion-workflow/SKILL.md",
+      "computedHash": "6cfab23f1fd3e6e742cc90ce95ace81ce4a62a9efa5820d47f35894f882926b3"
+    },
+    "plan-workflow": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/plan-workflow/SKILL.md",
+      "computedHash": "889a5070e3356ae22671564e6be775147a58451bcde7881ecf81e73cf29dce91"
+    },
+    "playwright": {
+      "source": "alexeykrol/claude-code-starter",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/playwright/SKILL.md",
+      "computedHash": "3743392291d4ce201903ee1dc3a99bba95ec3dfa07430b2d1dc15da424c9b0e1"
+    },
+    "pre-compact-note": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/pre-compact-note/SKILL.md",
+      "computedHash": "e42e1f295f199895b93810a26d332faea5a2cb7a02c6ed442f3e2294d1036338"
+    },
+    "research-workflow": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/research-workflow/SKILL.md",
+      "computedHash": "ffd4c0fce57144d7002f5531f19781ce55e044b6ab722d5c16e4116cc7e4f6ef"
+    },
+    "review-workflow": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/review-workflow/SKILL.md",
+      "computedHash": "ae690b6c515496ef747852a8b9dd81cfe732905a90e1031a6ee00e773d3abbfd"
+    },
+    "start": {
+      "source": "alexeykrol/claude-code-starter",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/start/SKILL.md",
+      "computedHash": "ca562358bd9f999d9620780dc3b2bf1a8b1b48ae108da63535ded8cb37602f08"
+    },
+    "take-task": {
+      "source": "restarter/lets-workflow",
+      "sourceType": "github",
+      "skillPath": "plugins/lets/skills/take-task/SKILL.md",
+      "computedHash": "0efb5c64ff7e31bc05b83da7a95502b338b7c784df3d270ef4e6bcb5d07ecb17"
+    },
+    "testing": {
+      "source": "alexeykrol/claude-code-starter",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/testing/SKILL.md",
+      "computedHash": "0227ed3197a97ae89bc82b03223c8bc7555d7658ea174c89a57eeb530990e21d"
+    }
+  }
+}
